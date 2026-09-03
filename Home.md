@@ -66,9 +66,9 @@ DXVK Manager automates all of that:
 
 ## Project Links
 
-- [[Source code](https://github.com/xRetr000/DXVK-Manager)](https://github.com/xRetr000/DXVK-Manager)
-- [[Latest release](https://github.com/xRetr000/DXVK-Manager/releases/latest)](https://github.com/xRetr000/DXVK-Manager/releases/latest)
-- [[Report an issue](https://github.com/xRetr000/DXVK-Manager/issues)](https://github.com/xRetr000/DXVK-Manager/issues)
+- [[Source code](https://github.com/xRetr000/DXVK-Manager)]
+- [[Latest release](https://github.com/xRetr000/DXVK-Manager/releases/latest)]
+- [[Report an issue](https://github.com/xRetr000/DXVK-Manager/issues)]
 
 ---
 
