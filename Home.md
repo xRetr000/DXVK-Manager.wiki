@@ -56,13 +56,13 @@ DXVK Manager automates all of that:
 
 | Page | What's in it |
 |---|---|
-| [[Installation](https://claude.ai/chat/Installation)](Installation) | Download the app, or build it from source |
-| [[Using DXVK Manager](https://claude.ai/chat/Using-DXVK-Manager)](Using-DXVK-Manager) | Walkthrough of installing and uninstalling DXVK |
-| [[Config Editor Guide](https://claude.ai/chat/Config-Editor-Guide)](Config-Editor-Guide) | Every dxvk.conf option explained |
-| [[DXVK Sources & Versions](https://claude.ai/chat/DXVK-Sources-and-Versions)](DXVK-Sources-and-Versions) | Official vs GPLAsync, and picking a specific release |
-| [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) | Fixes for common problems |
-| [[FAQ](https://claude.ai/chat/FAQ)](FAQ) | Quick answers to common questions |
-| [[Contributing](https://claude.ai/chat/Contributing)](Contributing) | How to report bugs or suggest features |
+| [[Installation](https://claude.ai/chat/Installation)] | Download the app, or build it from source |
+| [[Using DXVK Manager](https://claude.ai/chat/Using-DXVK-Manager)] | Walkthrough of installing and uninstalling DXVK |
+| [[Config Editor Guide](https://claude.ai/chat/Config-Editor-Guide)] | Every dxvk.conf option explained |
+| [[DXVK Sources & Versions](https://claude.ai/chat/DXVK-Sources-and-Versions)] | Official vs GPLAsync, and picking a specific release |
+| [[Troubleshooting](https://claude.ai/chat/Troubleshooting)] | Fixes for common problems |
+| [[FAQ](https://claude.ai/chat/FAQ)]| Quick answers to common questions |
+| [[Contributing](https://claude.ai/chat/Contributing)] | How to report bugs or suggest features |
 
 ## Project Links
 
