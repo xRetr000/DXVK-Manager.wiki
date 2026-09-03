@@ -47,7 +47,7 @@ DXVK Manager is a small open-source project, and outside input genuinely shapes 
 
 ## Reporting a Bug
 
-Open an [[issue](https://github.com/xRetr000/DXVK-Manager/issues/new)](https://github.com/xRetr000/DXVK-Manager/issues/new) and include:
+Open an [issue](https://github.com/xRetr000/DXVK-Manager/issues/new](https://github.com/xRetr000/DXVK-Manager/issues/new) and include:
 
 - **What you were doing** — which game, which action (install/uninstall/config save)
 - **What you expected** vs **what actually happened**
